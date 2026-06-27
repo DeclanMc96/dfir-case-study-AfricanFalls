@@ -2,7 +2,7 @@
 
 **Author:** Declan McGrath-Hughes  
 **Role:** Cybersecurity Analyst  
-**Date:** June 2026
+**Date:** June 2026  
 
 ## Executive Summary
 A digital forensics investigation was conducted on a suspect Windows endpoint to determine the extent of unauthorized activities. The investigation revealed that the threat actor, operating under the email alias `dreammaker82@protonmail.com`, utilized the workstation (IP: `192.168.1.20`) to conduct reconnaissance against the target domain `dfir.science`. Geolocation data extracted from photographic artifacts attributes the physical origin of the actor to Zambia. Furthermore, systemic vulnerabilities allowed for the extraction and cracking of local account credentials.
