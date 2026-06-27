@@ -1,7 +1,7 @@
 # DFIR Case Study: Unauthorized Reconnaissance & Credential Extraction
 
-**Author:** Declan
-**Role:** Cybersecurity Analyst
+**Author:** Declan McGrath-Hughes  
+**Role:** Cybersecurity Analyst  
 **Date:** June 2026
 
 ## Executive Summary
